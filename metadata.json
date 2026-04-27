@@ -1,0 +1,6 @@
+{
+  "name": "CodeSentinel",
+  "description": "AI-powered malware analysis tool for auditing code files and identifying malicious patterns using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
